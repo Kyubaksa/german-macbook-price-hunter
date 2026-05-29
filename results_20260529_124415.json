@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-05-29T12:44:15.872138",
+  "shop_results": [
+    {
+      "shop": "OTTO",
+      "model": "MacBook Air M4",
+      "price_eur": 1049.99,
+      "url": "https://www.otto.de/suche/MacBook+Air+M4/",
+      "note": ""
+    },
+    {
+      "shop": "MediaMarkt",
+      "model": "MacBook Air M4",
+      "price_eur": 1109.0,
+      "url": "https://www.mediamarkt.de/de/search.html?query=MacBook+Air+M4",
+      "note": ""
+    },
+    {
+      "shop": "Notebooksbilliger",
+      "model": "MacBook Air M4",
+      "price_eur": null,
+      "url": "https://www.notebooksbilliger.de/search?q=MacBook+Air+M4",
+      "note": "가격 추출 실패"
+    },
+    {
+      "shop": "Cyberport",
+      "model": "MacBook Air M4",
+      "price_eur": null,
+      "url": "https://www.cyberport.de/search/?q=MacBook+Air+M4",
+      "note": "가격 추출 실패"
+    }
+  ],
+  "mydealz_deals": [
+    {
+      "title": "[1.060,53€ eff.] Apple MacBook Air 15\" M4 Silber/Polarstern (16GB, 512GB, 10c/10c, MW1H3D/A) +20€ Shoop Gutschein +2% Cashback",
+      "price_eur": 1060.53,
+      "coupon_code": null,
+      "temperature": 344.0,
+      "url": "https://www.mydealz.de"
+    }
+  ]
+}
